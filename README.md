@@ -10,3 +10,7 @@ Materials used in the Small Group Activity [Wearable Technologies &amp; Biosigna
 ## Practical session #2
 
 [Slides](https://luca-menghini.github.io/WearableTech-Biosignals/practical-session-2.html)
+
+## Practical session #3
+
+[Slides](https://luca-menghini.github.io/WearableTech-Biosignals/practical-session-3.html)
