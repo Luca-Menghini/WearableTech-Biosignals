@@ -1,0 +1,170 @@
+---
+title: "Wearable technologies and<br> biosignals for user studies<br> [PS0000022]"
+subtitle: 'Practical session #3'
+author:
+  name: "<b>Luca Menghini, Ph.D.</b>"
+  url:  "https://scholar.google.it/citations?user=ZFRn4ssAAAAJ&hl=it&oi=ao"
+  affiliations:
+      - name: "<span style='color: #666666; font-weight: normal; margin-top: 15px; display: block;'>***<br>Master degree in <br>COGNITIVE SCIENCE FOR HUMAN-CENTRIC
+TECHNOLOGIES<br>University of Padova</span>"
+      - name: "<span style='color: #4657A9'><br><br>**TAP THE RIGHT ARROW (→) TO NAVIGATE**</span>"
+
+format:
+  revealjs:
+    self-contained: true
+    theme: mytheme.scss
+    logo: "img/logo.png"
+    transition: none
+    transition-speed: slow
+    background-transition: fade
+    slide-number: c/t
+    show-slide-number: all
+    incremental: true
+
+include-in-header:
+  - text: |
+      <style>
+      img { display: block; margin-left: auto; margin-right: auto; }
+      .reveal { font-size: 30px; }
+      .reveal h2 { font-size: 1.55em; }
+      .reveal h3 { font-size: 1.15em; }
+      .reveal .fragment { color: var(--r-main-color); }
+      .reveal .slide-logo {
+        height: 65px !important;
+        max-height: unset !important;
+        max-width: unset !important;
+      }
+      .reveal .prompt-box {
+        border-left: 4px solid #4657A9;
+        padding: .15em .55em;
+        margin-top: .35em;
+        font-size: .9em;
+      }
+      .reveal table {
+        font-size: .78em;
+      }
+      </style>
+fig-align: center
+---
+
+## Today
+
+::: {.nonincremental}
+
+<br>
+
+**10:30–10:40**  💻 Install the required R packages
+
+<br>
+
+**10:40–11:00**  👥 Quick group-project check-in
+
+<br>
+
+**11:00–11:55**  📈 Pre-process your EmbracePlus recording in R
+
+<br>
+
+**11:55–12:00**  ✅ Export and upload your final dataset
+
+:::
+
+## First things first: set up R
+
+::: {.nonincremental}
+
+<br>
+
+1. Download the **package-installation script** from Moodle.
+2. Run the entire script in RStudio.
+3. Check that all packages are successfully installed.
+4. **Restart R/RStudio** before starting the preprocessing activity.
+
+<br>
+
+::: {.prompt-box}
+While the packages are installing, move to your group and discuss your project.
+:::
+
+:::
+
+## Group project — quick check-in
+
+::: {.nonincremental}
+
+While the packages are installing:
+
+- briefly update each other on the **current version of your experiment**;
+- identify **one design choice that is still unclear or could be improved**;
+- discuss one possible solution.
+
+<br>
+
+::: {.prompt-box}
+Be ready to briefly share your open question or proposed improvement with the class.
+:::
+
+:::
+
+## Signal pre-processing in R
+
+::: {.nonincremental}
+
+### Your task
+
+1. Download **only your participant's files**.
+2. Open the **Practical Session 3 preprocessing script**.
+3. Set your **working directory** and **participant ID**.
+4. Follow the script from top to bottom:
+   - read and synchronize PPG, EDA and ACC;
+   - inspect raw signals and event tags;
+   - process PPG with the Shiny app;
+   - derive HR / RMSSD, SCL / SCRs, and ENMO;
+   - combine all indices into one dataset.
+
+If you find errors, strange signals, or unexpected outputs, stop and ask before continuing.
+
+:::
+
+## Final output
+
+::: {.nonincremental}
+
+At the end of the script, you should obtain one dataset with:
+
+<br>
+
+| ID | condition | mean_HR | rmssd | mean_SCL | nsSCRs | mean_ENMO |
+|:---|:---|---:|---:|---:|---:|---:|
+| CTXX | baseline | ... | ... | ... | ... | ... |
+| CTXX | task1 | ... | ... | ... | ... | ... |
+| CTXX | task2 | ... | ... | ... | ... | ... |
+| CTXX | recovery | ... | ... | ... | ... | ... |
+
+<br>
+
+- one row for each condition;
+- one column for each aggregated index;
+- `mean_ENMO` expressed in **mg**.
+
+::: {.prompt-box}
+Upload the exported `*_indices.csv` file on Moodle before leaving the session.
+:::
+
+:::
+
+## Next session: data analysis and group project
+
+::: {.nonincremental}
+
+<br> <br>
+
+The next session will be focused on:
+
+- integrating wearable data with performance and self-report data
+
+- visual comparisons across conditions for each variable
+
+- preparation of your presentation for the last in-person session
+
+:::
