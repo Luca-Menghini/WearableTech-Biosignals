@@ -1,0 +1,186 @@
+---
+title: "Wearable technologies and<br> biosignals for user studies<br> [PS0000022]"
+subtitle: 'Practical session #4'
+author:
+  name: "<b>Luca Menghini, Ph.D.</b>"
+  url:  "https://scholar.google.it/citations?user=ZFRn4ssAAAAJ&hl=it&oi=ao"
+  affiliations:
+      - name: "<span style='color: #666666; font-weight: normal; margin-top: 15px; display: block;'>***<br>Master degree in <br>COGNITIVE SCIENCE FOR HUMAN-CENTRIC
+TECHNOLOGIES<br>University of Padova</span>"
+      - name: "<span style='color: #4657A9'><br><br>**TAP THE RIGHT ARROW (→) TO NAVIGATE**</span>"
+
+format:
+  revealjs:
+    self-contained: true
+    theme: mytheme.scss
+    logo: "img/logo.png"
+    transition: none
+    transition-speed: slow
+    background-transition: fade
+    slide-number: c/t
+    show-slide-number: all
+    incremental: true
+
+include-in-header:
+  - text: |
+      <style>
+      img { display: block; margin-left: auto; margin-right: auto; }
+      .reveal { font-size: 30px; }
+      .reveal h2 { font-size: 1.55em; }
+      .reveal h3 { font-size: 1.15em; }
+      .reveal .fragment { color: var(--r-main-color); }
+      .reveal .slide-logo {
+        height: 65px !important;
+        max-height: unset !important;
+        max-width: unset !important;
+      }
+      .reveal .prompt-box {
+        border-left: 4px solid #4657A9;
+        padding: .15em .55em;
+        margin-top: .35em;
+        font-size: .9em;
+      }
+      .reveal table {
+        font-size: .78em;
+      }
+      </style>
+fig-align: center
+---
+
+## Today
+
+::: {.nonincremental}
+
+<br>
+
+**10:30–11:00**  📊 From processed data to results in R
+
+<br>
+
+**11:00–12:00**  👥 Group project: prepare your final study proposal
+
+<br><br>
+
+::: {.prompt-box}
+Today we move from **signals → indices → results → study interpretation**.
+:::
+
+:::
+
+## From processed data to results
+
+::: {.nonincremental}
+
+### Follow the analysis script
+
+::: {.nonincremental}
+
+1. Load the **processed datasets** produced in Practical Session 3.
+2. Combine data from all participants.
+3. Inspect the main variables and experimental conditions.
+4. Plot a few key outcomes across conditions.
+5. Compare physiological, movement and performance measures.
+6. Discuss what the patterns may — and may not — tell us.
+
+:::
+
+<br>
+
+::: {.prompt-box}
+Focus on interpretation, not only on whether one condition has a higher or lower value.
+:::
+
+:::
+
+## Group project — next step
+
+::: {.nonincremental}
+
+For the rest of the session, work with your group on the **final study proposal**.
+
+Use this time to:
+
+- consolidate the study design;
+- resolve any remaining unclear choices;
+- decide what to include in the final presentation;
+- divide presentation roles across group members.
+
+<br>
+
+::: {.prompt-box}
+By the end of today, your study should be clear enough that another group could understand exactly how you would run it.
+:::
+
+:::
+
+## What should your presentation include? (1/2)
+
+::: {.nonincremental .small}
+
+### 1. Research question, rationale, & hypotheses
+What user-study question are you addressing, and why is it interesting? Which process are you investigating and which are your hypotheses?
+
+### 2. Study design & procedure
+How many and which type of people would take part? What are the experimental conditions, task and sequence? Task durations? Any counterbalancing?
+
+### 3. Wearables, biosignals, indices, & other measures
+Which device(s) and signal(s) would you use? Which derived indices are relevant, and why? Which self-report and performance measures?
+
+:::
+
+## What should your presentation include? (2/2)
+
+::: {.nonincremental .small}
+
+### 4. Data processing & analysis
+How would you synchronize, preprocess and compare the data across conditions? Which are the main comparisons to answer your research question?
+
+### 5. Validity, confounders & feasibility
+What could bias or complicate the results? How would you reduce these problems?
+
+### 6. Expected interpretation
+What pattern of results would support your hypothesis, and what alternative explanations should be considered?
+
+:::
+
+## Final presentations — timing
+
+::: {.nonincremental}
+
+We have **5 groups** and approximately **90 minutes** for the final showcase.
+
+<br>
+
+### Per group
+
+**10 min** — presentation  
+**4 min** — questions & discussion
+
+<br>
+
+:::
+
+## One-hour work plan
+
+::: {.nonincremental}
+
+Use the remaining hour to build the structure of your presentation.
+
+<br>
+
+**First 15 min**  
+Agree on the final design and resolve open questions.
+
+**Next 30 min**  
+Prepare the presentation outline/slides and assign speaking roles.
+
+**Last 15 min**  
+Run through the full story once and check that it fits within 10 minutes.
+
+<br>
+
+::: {.prompt-box}
+Keep the presentation focused: explain the logic of the study, not every small methodological detail.
+:::
+
+:::
